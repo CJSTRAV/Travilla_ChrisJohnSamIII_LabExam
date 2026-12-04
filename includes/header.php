@@ -9,5 +9,5 @@
 <body>
 <header class="top">
   <a class="brand" href="login.php">mac demarco</a>
-  <nav aria-label="main"><a href="#">music</a><a href="#">tour</a><a href="#">shop</a></nav>
+  <nav aria-label="main"><a href="#">music</a><a href="#">tour</a><a href="#">shop</a><?= $nav_extra ?? "" ?></nav>
 </header>
